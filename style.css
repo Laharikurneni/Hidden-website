@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap');
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#0a0a0b;color:#f4f0e8;font-family:Inter,Arial,sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.hero{min-height:100vh;position:relative;overflow:hidden;background:radial-gradient(circle at 75% 35%,#30302c 0,#111112 38%,#070708 75%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,5,6,.95) 0%,rgba(5,5,6,.72) 48%,rgba(5,5,6,.12) 100%);pointer-events:none}
+nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:28px 7vw;border-bottom:1px solid rgba(255,255,255,.12)}
+.logo{font-family:"Cormorant Garamond",serif;font-size:22px;letter-spacing:3px}
+.navlinks{display:flex;gap:28px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}
+.navlinks a{opacity:.75}.navlinks a:hover{opacity:1}
+.hero-content{position:relative;z-index:1;min-height:calc(100vh - 80px);display:grid;grid-template-columns:1fr 420px;align-items:center;gap:6vw;padding:70px 9vw}
+.hero-copy{max-width:700px}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;opacity:.62}
+h1,h2,h3,blockquote{font-family:"Cormorant Garamond",serif;font-weight:500}
+h1{font-size:clamp(58px,8vw,112px);line-height:.9;margin:20px 0 30px}
+h1 span{font-style:italic;opacity:.7}
+.intro{max-width:520px;color:#c9c5bd;font-size:16px}
+.button{display:inline-block;margin-top:25px;padding:13px 23px;border:1px solid rgba(255,255,255,.45);font-size:11px;letter-spacing:2px;text-transform:uppercase;transition:.3s}
+.button:hover{background:#f4f0e8;color:#111}
+.portrait-wrap{justify-self:end;width:min(100%,420px);height:570px;overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.portrait-wrap img{width:100%;height:100%;object-fit:cover;object-position:center}
+.section{padding:120px 9vw}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:8vw;background:#111113}
+h2{font-size:clamp(44px,6vw,76px);line-height:.98;margin:15px 0}
+.text{max-width:600px;color:#c8c4bd}
+.books{background:#0a0a0b}
+.section-heading{margin-bottom:60px}
+.book-card{display:grid;grid-template-columns:100px 1fr;gap:30px;padding:55px 0;border-top:1px solid rgba(255,255,255,.16);max-width:1000px}
+.book-number{font-family:"Cormorant Garamond",serif;font-size:42px;opacity:.35}
+.book-card h3{font-size:48px;margin:8px 0 15px}
+.book-card p{max-width:650px;color:#bbb7b0}
+.coming{font-size:10px;text-transform:uppercase;letter-spacing:2px;opacity:.55}
+.quote-section{padding:150px 9vw;text-align:center;background:#171718}
+blockquote{font-size:clamp(40px,6vw,80px);line-height:1.05;max-width:1000px;margin:30px auto}
+.quote-section>p:last-child{color:#aaa}
+.simple{max-width:1100px}
+.outline{margin-top:10px}
+.mail{display:inline-block;margin-top:15px;color:#d9d0c1;border-bottom:1px solid #777}
+footer{display:flex;justify-content:space-between;padding:35px 7vw;border-top:1px solid rgba(255,255,255,.12);font-size:10px;letter-spacing:2px;opacity:.6}
+@media(max-width:850px){
+  .navlinks{display:none}
+  .hero-content{grid-template-columns:1fr;padding:55px 7vw}
+  .portrait-wrap{justify-self:start;width:270px;height:360px}
+  .about{grid-template-columns:1fr;gap:25px}
+  .section{padding:85px 7vw}
+  .book-card{grid-template-columns:55px 1fr}
+  .book-card h3{font-size:38px}
+  footer{gap:20px;flex-direction:column}
+}
+
+.dob{font-size:12px;letter-spacing:3px;text-transform:uppercase;opacity:.55;margin:22px 0 0}

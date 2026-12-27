@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lahari Kurneni — Author</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, serif;
+      background: #faf7f5;
+      color: #2d2523;
+      line-height: 1.6;
+    }
+    header {
+      padding: 70px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #ead9d2, #f8eee9);
+    }
+    header h1 { font-size: clamp(2.2rem, 7vw, 4.5rem); }
+    header p { margin-top: 10px; font-size: 1.1rem; }
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: #2d2523;
+      padding: 14px;
+      text-align: center;
+    }
+    nav a {
+      color: white; text-decoration: none; margin: 0 12px;
+      font-family: Arial, sans-serif; font-size: .95rem;
+    }
+    section { max-width: 1000px; margin: auto; padding: 65px 20px; }
+    h2 { text-align: center; font-size: 2rem; margin-bottom: 30px; }
+    .book {
+      display: grid; grid-template-columns: 260px 1fr; gap: 35px;
+      align-items: center;
+      background: white; padding: 30px; border-radius: 18px;
+      box-shadow: 0 8px 30px rgba(0,0,0,.08);
+    }
+    .cover {
+      min-height: 350px; border-radius: 12px;
+      background: linear-gradient(145deg, #30251f, #9b7768);
+      color: white; display: flex; flex-direction: column;
+      justify-content: center; align-items: center; text-align: center; padding: 25px;
+    }
+    .cover small { letter-spacing: 2px; }
+    .cover h3 { font-size: 1.8rem; margin: 20px 0; }
+    .tag { display: inline-block; background: #ead9d2; padding: 5px 12px;
+      border-radius: 20px; margin: 4px; font-family: Arial, sans-serif; font-size: .85rem; }
+    .btn {
+      display: inline-block; margin-top: 20px; padding: 12px 20px;
+      border-radius: 25px; background: #2d2523; color: white;
+      text-decoration: none; font-family: Arial, sans-serif;
+    }
+    .youtube {
+      text-align: center; background: #fff;
+      border-radius: 18px; padding: 45px 20px;
+      box-shadow: 0 8px 30px rgba(0,0,0,.06);
+    }
+    footer { text-align: center; padding: 30px; background: #2d2523; color: white; }
+    @media (max-width: 700px) {
+      .book { grid-template-columns: 1fr; }
+      .cover { min-height: 300px; max-width: 260px; margin: auto; }
+      nav a { margin: 0 5px; font-size: .8rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Lahari Kurneni</h1>
+  <p>Author • Storyteller • Dreamer</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#books">Books</a>
+  <a href="#youtube">YouTube</a>
+</nav>
+
+<section id="about">
+  <h2>About the Author</h2>
+  <p style="text-align:center; max-width:700px; margin:auto;">
+    Welcome to the official website of <strong>Lahari Kurneni</strong>.
+    Here you'll find my books, stories, creative work and latest updates.
+  </p>
+</section>
+
+<section id="books">
+  <h2>My Books</h2>
+  <div class="book">
+    <div class="cover">
+      <small>A NOVEL BY</small>
+      <h3>The Girl Who Chose Tomorrow</h3>
+      <span>Lahari Kurneni</span>
+    </div>
+    <div>
+      <h3>The Girl Who Chose Tomorrow</h3>
+      <p style="margin:15px 0;">
+        A story about courage, choices, relationships and finding the strength
+        to choose your own tomorrow.
+      </p>
+      <span class="tag">Novel</span>
+      <span class="tag">Drama</span>
+      <span class="tag">Coming-of-age</span>
+      <br>
+      <!-- Replace # with your actual Wattpad/book link -->
+      <a class="btn" href="#" target="_blank">Read the Book →</a>
+    </div>
+  </div>
+</section>
+
+<section id="youtube">
+  <h2>My YouTube Channel</h2>
+  <div class="youtube">
+    <h3>Lahari Kurneni</h3>
+    <p>Follow my YouTube channel for my latest creative content.</p>
+    <a class="btn" href="https://www.youtube.com/@laharikurneni-77" target="_blank">
+      Visit YouTube Channel →
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Lahari Kurneni • Official Author Website
+</footer>
+
+</body>
+</html>
